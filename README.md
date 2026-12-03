@@ -1,7 +1,8 @@
 # DUSTLINE GP — Ember Ridge Circuit
 
-[![make.fun](https://make.fun/badge/competition/best-racing-game-20261202-2000)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![make.fun entry](https://make.fun/badge/entry/best-racing-game-20261202-2000)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/Tkebun47/best-racing-game-20261202-2000-entry/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/Tkebun47/best-racing-game-20261202-2000-entry/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 [![built with make.fun](https://make.fun/badge/built-with)](https://make.fun/r/85mwn9zn)
 
 An original top-down circuit racer built for the
